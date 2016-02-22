@@ -8,6 +8,8 @@
 
 [[Installation|Installation]]
 
+[[Authentication|Authentication]]
+
 [[Examples|Examples]]
 
 [[Errors|Errors]]
