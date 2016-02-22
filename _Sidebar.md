@@ -1,13 +1,21 @@
 [[Home|Home]]
 
-[[Terminology|Terminology]]
+
 ***
 ###Introduction
 
+[[Terminology|Terminology]]
+
 [[Installation|Installation]]
 
-[[API Guide|API Guide]]
+[[Examples|Examples]]
+
+[[Errors|Errors]]
 ***
 ###Status
 
 [[Performance|Performance]]
+***
+##Developer Tools
+
+[[API|API]]
