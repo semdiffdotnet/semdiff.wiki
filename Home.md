@@ -6,10 +6,10 @@ SemDiff is designed to be a better C# diffing tool. Most diffing tools currently
 SemDiff is designed to look at open pull requests and find any merge conflicts, whether semantic or not, before they occur.
 
 #Getting Started
-[Installation](https://github.com/semdiffdotnet/semdiff/wiki/Installation)
+[[Installation|Installation]]
 
-[API Guide](https://github.com/semdiffdotnet/semdiff/wiki/API-Guide)
+[[API Guide|API Guide]]
 
-[Terminology](https://github.com/semdiffdotnet/semdiff/wiki/Terminology)
+[[Terminology|Terminology]]
 #Testing
-[Performance](https://github.com/semdiffdotnet/semdiff/wiki/Performance)
+[[Performance|Performance]]
