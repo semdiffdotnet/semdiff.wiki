@@ -1,3 +1,3 @@
-# API Guide
+# API
 
-This is where we will have examples on how to use SemDiff.
+This is where we will have source code documentation.
