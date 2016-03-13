@@ -13,7 +13,7 @@ SemDiff is designed to look at open pull requests and find any merge conflicts, 
 
 [[Examples|Examples]]
 
-[[Errors|Errors]]
+[[SemDiff Warning|SemDiff Warning]]
 #Status
 [[Performance|Performance]]
 #Developer Tools
