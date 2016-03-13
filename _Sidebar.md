@@ -12,7 +12,7 @@
 
 [[Examples|Examples]]
 
-[[Errors|Errors]]
+[[SemDiff Warning|SemDiff Warning]]
 ***
 ###Status
 
