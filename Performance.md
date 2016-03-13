@@ -1,6 +1,6 @@
 #Performance
 
-| Repository | Build Time | Build Time with SemDiff |
-| ---------- | ---------- | ----------------------- |
-|[Roslyn](https://github.com/dotnet/roslyn) |      |    |
-|[Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json)|    |     |
+| Repository |Date and Version| Build Time | Build Time with SemDiff |
+| ---------- |----------------| ---------- | ----------------------- |
+|[Roslyn](https://github.com/dotnet/roslyn) |   |   |    |
+|[Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json)|    |     |   |
