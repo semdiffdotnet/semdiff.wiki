@@ -1,6 +1,6 @@
 #Setup
 
-To use SemDiff, NuGet must be [installed](https://docs.nuget.org/consume/installing-nuget) through the Visual Studio Extension Manager.
+To use SemDiff, [NuGet](https://www.nuget.org/) must be [installed](https://docs.nuget.org/consume/installing-nuget) through the Visual Studio Extension Manager.
 
 #Installation
 Once NuGet is installed, follow the instructions below.
