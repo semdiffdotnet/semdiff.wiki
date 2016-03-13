@@ -1,3 +1,0 @@
-#Error Codes
-|Code|Description|
-|---|----|
