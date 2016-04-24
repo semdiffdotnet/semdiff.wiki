@@ -8,7 +8,7 @@
 
 [[Installation|Installation]]
 
-[[Authentication|Authentication]]
+[[Configuration|Configuration]]
 
 [[Examples|Examples]]
 
