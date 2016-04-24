@@ -4,10 +4,14 @@ The configuration file sets the authentication user name and authentication key.
 
 #Why authenticate?
 
-GitHub only allows for 60 unauthenticated API calls per hour. Authentication allows SemDiff to run better over the long term. While there is a cap  of 5000 authenticated API calls per hour, it would require an extremely large project to hit.
+GitHub only allows for 60 unauthenticated API calls per hour. Authentication allows SemDiff to make more API calls per hour. There is a cap  of 5000 authenticated API calls per hour, but this would require an extremely large project with lots of changing pull requests to exceed.
 
 #Why line endings?
-Different operating systems use different line endings. Windows uses CRLF(\r\n). Linux and OSX use LF(\n). How SemDiff looks at files, these different line endings will cause conflicts that should not exists. To handle this problem, SemDiff normalizes line endings. The configuration file allows a user to set this, but it uses a default value of CRLF.
+Different operating systems use different line endings. Windows uses CRLF(\r\n). Linux and OSX use LF(\n). Different line endings cause an effect similar to radio static, making it hard to see real conflicts. To handle this problem, SemDiff normalizes line endings. The configuration file allows a user to set this, but it uses a default value of CRLF.
+
+#Getting Authentication Token
+
+Go to [https://github.com/settings/tokens/new](https://github.com/settings/tokens/new). SemDiff does not require any of the scopes. Simply name the token and save it. This will send you to the tokens page and show you the value for the token you just created. Save that token value somewhere (or keep the value copied and use it for [Setup](#Setup)). 
 
 #Setup
 
