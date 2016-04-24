@@ -9,7 +9,7 @@ SemDiff is designed to look at open pull requests and find any merge conflicts, 
 
 [[Installation|Installation]]
 
-[[Authentication|Authentication]]
+[[Configuration|Configuration]]
 
 [[Examples|Examples]]
 
