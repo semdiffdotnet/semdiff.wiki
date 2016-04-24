@@ -14,6 +14,11 @@ Different operating systems use different line endings. Windows uses CRLF(\r\n).
 After installation, a .semdiff folder is created within the repository (it is automatically added to .gitignore). Within this folder is a file named "User_Config.json". The basic layout for the file is already written and just needs to be filled in.
 
 Initially the file looks like this:
-![](http://imgur.com/NFGAPz4)
-Edit this file and add a username and authentication token, like this:![this](http://imgur.com/6YmIvPu)
+
+![](http://i.imgur.com/NFGAPz4.png)
+
+Edit this file and add a username and authentication token, like this:
+
+![](http://i.imgur.com/6YmIvPu.png)
+
 Don't forget to add the quotation marks around your username and authentication token. Additionally, if preferred, line endings can be changed to LF.
