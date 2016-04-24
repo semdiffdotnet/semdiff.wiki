@@ -15,7 +15,8 @@ After installation, a .semdiff folder is created within the repository (it is au
 
 Initially the file looks like this:
 
-![](http://i.imgur.com/NFGAPz4.png)
+![](http://i.imgur.com/NFGAPz4.png?1)
+
 
 Edit this file and add a username and authentication token, like this:
 
