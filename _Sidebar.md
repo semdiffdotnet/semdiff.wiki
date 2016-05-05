@@ -14,10 +14,6 @@
 
 [[SemDiff Warning|SemDiff Warning]]
 ***
-###Status
-
-[[Performance|Performance]]
-***
 ##Developer Tools
 
 [[API|API]]
