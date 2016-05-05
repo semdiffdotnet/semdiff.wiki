@@ -6,7 +6,7 @@ Term|Description
 ----|-----
 Local Cache | `.semdiff` directory created at the root of the repo containing a cache of all the files that are contained in pull requests as well as a configuration file.
 Analyzer | The entry point to the analyzer is the SemDiffAnalyzer class
-Tree | The `SyntaxTree` provided by Roslyn. `SyntaxTree` is the abstract syntax tree used by the compiler, SemDiff uses the trees in analysis.
+Tree | The `SyntaxTree` provided by Roslyn. `SyntaxTree` is the abstract syntax tree used by the compiler, SemDiff uses the trees in the analysis.
 
 ## Project Structure
 
@@ -22,22 +22,27 @@ SemDiff.Vsix | Extension project used for debugging
 
 SemDiff can be divided into three major components:
 
- * Interaction with GitHub, maintaining the local cache, and indentifying the files that belong in a repo
+ * Interaction with GitHub, local cache maintenance, and repo identification
  * Analysis of the data from GitHub and from the analyzer
  * Conversion of detected conditions into `Diagnostic`s that are reported 
 
-The components are connected by the `SemDiffAnalyzer` class. This class is the entry point for the analyzer. [Documentation for `DiagnosticAnalyzer`s can be found on the rosyln Wiki.](https://github.com/dotnet/roslyn/blob/master/docs/analyzers/Analyzer%20Actions%20Semantics.md) SemDiff is run on every compliation of the project (`CompilationAction` call back).
+## Connecting the Components
+
+The components are connected by the `SemDiffAnalyzer` class. This class is the entry point for the analyzer. [Documentation for `DiagnosticAnalyzer`s can be found on the Roslyn Wiki.](https://github.com/dotnet/roslyn/blob/master/docs/analyzers/Analyzer%20Actions%20Semantics.md) SemDiff is run on every compilation of the project (`CompilationAction` call back).
 
 The following steps happen when SemDiff's `OnCompilation` method is called:
- 1. A mapping between repos and trees is constructed
-    * In common case is that there will be one repo, however nothing prevents a project being stored in multiple repos
-    * Trees that are not contained in a repo will be filtered out. Often temporary files are included in in the compilation however they do not need to be analyzed.
+ 1. A mapping between repositories and trees is constructed
+    * In common case is that there will be one repo but nothing prevents a project being stored in multiple repositories 
+    * Trees that are not contained in a repo will be filtered out. Often temporary files are included in the compilation that should be ignored.
     * A new repo instance is created if a new repo is found
  2. The GitHub data is updated for each repo
  3. Each syntax tree for each repo is Analyzed
+ 4. If any false positives or false negatives were found they are converted into `Diagnostic` instances
+ 5. If errors occur executing other steps then a special diagnostics are returned
 
 ## Dependencies
 
+SemDiff is a unique analyzer. Typical analyzers only perform static analysis the trees provided by the analyzer interface. Because Roslyn provides most of the tools needed for static analysis, analyzers don't typically have dependencies on other libraries. 
+
 ### LibGit2Sharp
 
-TODO
