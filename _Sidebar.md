@@ -15,5 +15,6 @@
 [[SemDiff Warning|SemDiff Warning]]
 ***
 ##Developer Tools
+[[API Terminology and Introduction|API Terminology and Introduction]]
 
-[[API|API]]
+[[API|http://mrose90.github.io/SemDiff-API/]]
