@@ -17,4 +17,4 @@ SemDiff is designed to look at open pull requests and find any merge conflicts, 
 #Developer Tools
 [[API Terminology and Introduction|API Terminology and Introduction]]
 
-[[API|http://mrose90.github.io/SemDiff-API/]]
+[[API|https://semdiffdotnet.github.io/semdiff/]]
