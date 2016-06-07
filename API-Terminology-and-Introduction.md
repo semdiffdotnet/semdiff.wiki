@@ -46,3 +46,7 @@ SemDiff is a unique analyzer. Typical analyzers only perform static analysis the
 
 ### LibGit2Sharp
 
+LibGit2Sharp is a library that wraps the native git library with a managed api. This allows most git functions to be executed in C# code. SemDiff uses LibGit2Sharp to query which files have changed locally and retrieving the remote URLs from the `.git/config`.
+
+### Json.NET
+Json.NET (or Newtonsoft.Json) is a JSON serialization library that SemDiff uses with the GitHub’s Json API.
