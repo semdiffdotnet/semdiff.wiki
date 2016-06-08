@@ -1,12 +1,4 @@
-# Inside SemDiff
-
-## Terms
-
-Term|Description
-----|-----
-Local Cache | `.semdiff` directory created at the root of the repo containing a cache of all the files that are contained in pull requests as well as a configuration file.
-Analyzer | The entry point to the analyzer is the SemDiffAnalyzer class
-Tree | The `SyntaxTree` provided by Roslyn. `SyntaxTree` is the abstract syntax tree used by the compiler, SemDiff uses the trees in the analysis.
+See [[Terminology|Terminology]] to for details on the terms used on this page.
 
 ## Project Structure
 
