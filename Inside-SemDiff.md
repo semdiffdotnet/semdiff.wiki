@@ -45,3 +45,7 @@ LibGit2Sharp is a library that wraps the native git library with a managed api. 
 
 ### Json.NET
 Json.NET (or Newtonsoft.Json) is a JSON serialization library that SemDiff uses with the GitHub’s Json API.
+
+##Detecting Moved Methods
+
+Moved methods are detected by storing a list of removed methods (existed in ancestor, doesn't exist in new version) in the local document and the remote document. If a added method is found in the same version (didn't exist in old ancestor, but exists in new version) the other version is checked to see if the same method has been changed. When it has been both changed and moved in both versions it is reported as a false positive.
