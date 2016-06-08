@@ -20,7 +20,10 @@ SemDiff can be divided into three major components:
 
 ### GitHub and the Local Cache
 
+
 SemDiff searches within the project folder for the .git file in order to obtain the the information necessary to query the GitHub API about the repository. Once this is found, a .semdiff folder is created in the root directory. SemDiff uses this directory to store open pull request files within number folders referring to the pull request number on GitHub. SemDiff only looks for C# files and stores them within the same folder structure as they are found on GitHub. SemDiff also creates a .json file every time these files are updated to allow for reloading of the data next time visual studio is launched and the project is open. 
+
+When SemDiff queries GitHub it looks for a few things. First, it passes an ETag to check and see if any changes to the pull requests have been made. If changes have been made, SemDiff receives a list of pull requests. It then requests a file list for each pull request. It uses the links provided within the pull request file list to download every C# file within the pull request. SemDiff also handles pagination within both the pull request list query and pull request file list query.
 ## Connecting the Components
 
 The components are connected by the `SemDiffAnalyzer` class. This class is the entry point for the analyzer. [Documentation for `DiagnosticAnalyzer`s can be found on the Roslyn Wiki.](https://github.com/dotnet/roslyn/blob/master/docs/analyzers/Analyzer%20Actions%20Semantics.md) SemDiff is run on every compilation of the project (`CompilationAction` call back).
