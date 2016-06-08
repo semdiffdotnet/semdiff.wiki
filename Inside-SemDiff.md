@@ -24,7 +24,7 @@ SemDiff searches within the project folder for the .git file in order to obtain 
 
 When SemDiff queries GitHub it looks for a few things. First, it passes an ETag to check and see if any changes to the pull requests have been made. If changes have been made, SemDiff receives a list of pull requests. It then requests a file list for each pull request. It uses the links provided within the pull request file list to download every C# file within the pull request. SemDiff also handles pagination within both the pull request list query and pull request file list query.
 
-##Detecting Moved Methods
+###Detecting Moved Methods
 
 Moved methods are detected by storing a list of removed methods (existed in ancestor, doesn't exist in new version) in the local document and the remote document. If a added method is found in the same version (didn't exist in old ancestor, but exists in new version) the other version is checked to see if the same method has been changed. When it has been both changed and moved in both versions it is reported as a false positive.
 
