@@ -15,6 +15,6 @@
 [[SemDiff Warning|SemDiff Warning]]
 ***
 ##Developer Tools
-[[API Terminology and Introduction|API Terminology and Introduction]]
+[[Inside SemDiff|Inside SemDiff]]
 
 [[API|https://semdiffdotnet.github.io/semdiff/]]
