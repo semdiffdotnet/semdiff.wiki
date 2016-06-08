@@ -8,7 +8,7 @@
 
 **Local Cache**: `.semdiff` directory created at the root of the repo containing a cache of all the C# files that are contained in pull requests as well as a configuration file.
 
-**[Roslyn Compiler](roslyn.io)**: “Roslyn provides open-source C# and Visual Basic compilers with rich code analysis APIs. It enables building code analysis tools with the same APIs that are used by Visual Studio.” – Roslyn Readme
+**[[Roslyn Compiler|http://roslyn.io]]**: “Roslyn provides open-source C# and Visual Basic compilers with rich code analysis APIs. It enables building code analysis tools with the same APIs that are used by Visual Studio.” – Roslyn Readme
 
 **Semantics**: The meanings of a programs various elements. 
 
