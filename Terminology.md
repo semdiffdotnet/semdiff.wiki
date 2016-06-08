@@ -9,3 +9,9 @@
 **Semantics**: The meanings of a programs various elements. 
 
 **Syntax**: The set of rules that defines a correctly structured fragment of code in a language.
+
+**Analyzer**:  The entry point to SemDiff is an override of `DiagnosticAnalyzer` provided by the Roslyn framework.
+
+**Tree**: The `SyntaxTree` provided by Roslyn. `SyntaxTree` is the abstract syntax tree used by the compiler, SemDiff uses the trees in the analysis.
+
+**Local Cache**: `.semdiff` directory created at the root of the repo containing a cache of all the files that are contained in pull requests as well as a configuration file.
