@@ -31,7 +31,7 @@ Moved methods are detected by storing a list of removed methods (existed in ance
 
 ### Detecting Changed Base Classes
 
-SemDiff uses the `SemanticModel' provided Roslyn to find the tree containing the base class. The file path in the tree allows SemDiff to lookup the base class file in the local cache. If the file was in a pull request the `ClassDeclarationSyntax` nodes for each file are mapped. The class contents are then diffed. If there are changes a false positive is reported to the user.
+SemDiff uses the `SemanticModel` provided Roslyn to find the tree containing the base class. The file path in the tree allows SemDiff to lookup the base class file in the local cache. If the file was in a pull request the `ClassDeclarationSyntax` nodes for each file are mapped. The class contents are then diffed. If there are changes a false positive is reported to the user.
 
 ### Connecting the Components
 
