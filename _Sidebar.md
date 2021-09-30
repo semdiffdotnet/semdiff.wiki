@@ -1,8 +1,8 @@
-###[[SemDiff Home|Home]]
+### [[SemDiff Home|Home]]
 
 
 ***
-###Introduction
+### Introduction
 
 [[Terminology|Terminology]]
 
@@ -14,7 +14,7 @@
 
 [[SemDiff Warning|SemDiff Warning]]
 ***
-##Developer Tools
+## Developer Tools
 [[Inside SemDiff|Inside SemDiff]]
 
 [[API|https://semdiffdotnet.github.io/semdiff/]]
